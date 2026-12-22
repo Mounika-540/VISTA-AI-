@@ -1,0 +1,6 @@
+{
+  "name": "VISTA AI",
+  "description": "Visual interactive shopping assistant powered by local intent detection, smart recommendations, IndexedDB storage, and an interactive 3D shopping basket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

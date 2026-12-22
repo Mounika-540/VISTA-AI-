@@ -1,0 +1,410 @@
+[
+  {
+    "id": "aurora-x1",
+    "name": "Aurora X1 Wireless Headphones",
+    "brand": "Aether Audio",
+    "category": "Audio",
+    "price": 299,
+    "originalPrice": 349,
+    "rating": 4.9,
+    "reviews": 418,
+    "stock": 14,
+    "tagline": "Adaptive planar noise cancelling with 42-hour battery life.",
+    "description": "Precision-milled titanium hinges and memory-foam lambskin cushions house dual 45mm planar drivers for effortless spatial separation and studio-grade clarity.",
+    "image": "/src/assets/images/product_aurora_headphones_1797917944124.jpg",
+    "accentHex": "#22d3ee",
+    "modelKind": "headphones",
+    "colors": [
+      { "name": "Obsidian", "hex": "#1e2433" },
+      { "name": "Brushed Titanium", "hex": "#8b95a5" },
+      { "name": "Midnight Violet", "hex": "#4c3b7a" }
+    ],
+    "tags": ["wireless", "noise cancelling", "bluetooth", "audio", "studio", "music", "headphones", "headset", "over-ear", "travel"],
+    "complementaryIds": ["pulse-s4", "halo-stand", "echo-mini"],
+    "specs": [
+      { "label": "Driver", "value": "45mm Planar Magnetic" },
+      { "label": "Battery", "value": "42 hrs (ANC active)" },
+      { "label": "Connectivity", "value": "Bluetooth 5.4 / USB-C Lossless" },
+      { "label": "Weight", "value": "258 g" }
+    ],
+    "featured": true,
+    "badge": "Best Seller"
+  },
+  {
+    "id": "pulse-s4",
+    "name": "Pulse S4 Titanium Watch",
+    "brand": "ChronoLab",
+    "category": "Wearables",
+    "price": 389,
+    "originalPrice": 429,
+    "rating": 4.8,
+    "reviews": 296,
+    "stock": 9,
+    "tagline": "Sapphire-glass health & pacing smartwatch built in grade-5 titanium.",
+    "description": "Ultra-minimal round sapphire display paired with continuous heart-rate variability, dual-band GPS, sleep recovery insights, and a 7-day low-power mode.",
+    "image": "/src/assets/images/product_pulse_smartwatch_1797917944960.jpg",
+    "accentHex": "#a78bfa",
+    "modelKind": "smartwatch",
+    "colors": [
+      { "name": "Raw Titanium", "hex": "#7f8794" },
+      { "name": "Slate Graphite", "hex": "#283044" },
+      { "name": "Deep Plum", "hex": "#5b3b75" }
+    ],
+    "tags": ["smartwatch", "watch", "fitness", "wearable", "titanium", "gps", "health", "sapphire", "minimalist"],
+    "complementaryIds": ["nova-knit", "aurora-x1", "velo-earbuds"],
+    "specs": [
+      { "label": "Case", "value": "42mm Grade-5 Titanium" },
+      { "label": "Crystal", "value": "Domed Sapphire Glass" },
+      { "label": "Battery", "value": "Up to 7 days" },
+      { "label": "Water Rating", "value": "5 ATM / 50m" }
+    ],
+    "featured": true,
+    "badge": "Top Rated"
+  },
+  {
+    "id": "nova-knit",
+    "name": "Nova Stride Knit Runners",
+    "brand": "Kinetik Form",
+    "category": "Footwear",
+    "price": 175,
+    "originalPrice": 210,
+    "rating": 4.7,
+    "reviews": 512,
+    "stock": 22,
+    "tagline": "Breathable 3D-knit upper with sculpted dual-density rebound sole.",
+    "description": "Engineered for urban miles and studio travel alike, Nova Stride blends zero-seam compression knit ventilation with a responsive carbon-tuned heel rocker.",
+    "image": "/src/assets/images/product_nova_sneakers_1797917944924.jpg",
+    "accentHex": "#38bdf8",
+    "modelKind": "sneaker",
+    "colors": [
+      { "name": "Graphite Mist", "hex": "#4f5666" },
+      { "name": "Carbon Black", "hex": "#1d222e" },
+      { "name": "Glacier Slate", "hex": "#93a3b8" }
+    ],
+    "tags": ["shoes", "sneakers", "running", "footwear", "athletic", "knit", "comfortable", "travel", "urban", "kicks"],
+    "complementaryIds": ["pulse-s4", "prism-pack", "velo-earbuds"],
+    "specs": [
+      { "label": "Upper", "value": "Seamless 3D Breathable Knit" },
+      { "label": "Midsole", "value": "Dual-Density Nitrogen Foam" },
+      { "label": "Drop", "value": "8mm" },
+      { "label": "Weight", "value": "238 g (size 9)" }
+    ],
+    "featured": true,
+    "badge": "New Drop"
+  },
+  {
+    "id": "lumina-arc",
+    "name": "Lumina Halo Desk Lamp",
+    "brand": "Atelier Lux",
+    "category": "Home & Lighting",
+    "price": 219,
+    "rating": 4.9,
+    "reviews": 184,
+    "stock": 11,
+    "tagline": "Smoked glass diffuser ring on anodized gunmetal aluminum stem.",
+    "description": "Stepless rotary brightness and circadian color tuning shift smoothly from 2700K evening warmth to crisp 5000K daylight focus with zero flicker.",
+    "image": "/src/assets/images/product_lumina_lamp_1797917945586.jpg",
+    "accentHex": "#fbbf24",
+    "modelKind": "lamp",
+    "colors": [
+      { "name": "Gunmetal", "hex": "#3d424e" },
+      { "name": "Warm Bronze", "hex": "#7b6248" },
+      { "name": "Matte Black", "hex": "#1b1e28" }
+    ],
+    "tags": ["lamp", "light", "lighting", "desk", "home", "ambient", "warm", "glass", "minimalist", "decor", "office"],
+    "complementaryIds": ["slate-keys", "halo-stand", "thermo-mug"],
+    "specs": [
+      { "label": "Color Temp", "value": "2700K – 5000K Tunable" },
+      { "label": "Output", "value": "650 Lumens (CRI 96+)" },
+      { "label": "Materials", "value": "Anodized Aluminum & Smoked Glass" },
+      { "label": "Power", "value": "USB-C PD 18W" }
+    ],
+    "featured": true,
+    "badge": "Editor Pick"
+  },
+  {
+    "id": "solaris-m5",
+    "name": "Solaris M5 Mirrorless Camera",
+    "brand": "Optika",
+    "category": "Photography",
+    "price": 1249,
+    "originalPrice": 1399,
+    "rating": 4.9,
+    "reviews": 143,
+    "stock": 5,
+    "tagline": "40MP magnesium-alloy camera with tactile milled aperture dials.",
+    "description": "Built for street photographers and filmmakers demanding analog tactility. Features 5-axis stabilization, 6.2K internal capture, and a razor-sharp 35mm f/2 lens.",
+    "image": "/src/assets/images/product_solaris_camera_1797917945803.jpg",
+    "accentHex": "#22d3ee",
+    "modelKind": "camera",
+    "colors": [
+      { "name": "Stealth Black", "hex": "#181d29" },
+      { "name": "Anodized Silver", "hex": "#9aa4b2" }
+    ],
+    "tags": ["camera", "mirrorless", "photography", "lens", "creator", "video", "4k", "street", "travel", "premium"],
+    "complementaryIds": ["prism-pack", "aurora-x1", "orbit-mouse"],
+    "specs": [
+      { "label": "Sensor", "value": "40.2MP APS-C BSI CMOS" },
+      { "label": "Video", "value": "6.2K 30p / 4K 60p 10-bit" },
+      { "label": "Stabilization", "value": "5-Axis IBIS (7 stops)" },
+      { "label": "Included Lens", "value": "35mm f/2 Weather-Sealed" }
+    ],
+    "featured": true,
+    "badge": "Limited Run"
+  },
+  {
+    "id": "velo-earbuds",
+    "name": "Velo Air Pro Earbuds",
+    "brand": "Aether Audio",
+    "category": "Audio",
+    "price": 149,
+    "originalPrice": 179,
+    "rating": 4.6,
+    "reviews": 634,
+    "stock": 30,
+    "tagline": "Featherlight hybrid ANC earbuds with translucent magnetic case.",
+    "description": "Engineered for workouts and daily commutes with IPX5 sweat protection, adaptive wind filtering, multipoint pairing, and low-latency gaming audio.",
+    "svgArtwork": "earbuds",
+    "accentHex": "#22d3ee",
+    "modelKind": "earbuds",
+    "colors": [
+      { "name": "Cyan Frost", "hex": "#0e7490" },
+      { "name": "Obsidian", "hex": "#1c2230" },
+      { "name": "Violet Smoke", "hex": "#5b21b6" }
+    ],
+    "tags": ["earbuds", "audio", "wireless", "cheap", "budget", "workout", "commute", "bluetooth", "music", "portable", "in-ear"],
+    "complementaryIds": ["pulse-s4", "nova-knit", "flux-wallet"],
+    "specs": [
+      { "label": "Battery", "value": "8 hrs / 32 hrs with case" },
+      { "label": "Protection", "value": "IPX5 Water Resistant" },
+      { "label": "Charging", "value": "Qi Wireless + USB-C" },
+      { "label": "Weight", "value": "4.2 g per bud" }
+    ],
+    "featured": true
+  },
+  {
+    "id": "echo-mini",
+    "name": "Echo Sphere Spatial Speaker",
+    "brand": "Sonix Lab",
+    "category": "Audio",
+    "price": 249,
+    "rating": 4.8,
+    "reviews": 207,
+    "stock": 16,
+    "tagline": "360-degree acoustic sculpture with deep bass waveguide.",
+    "description": "Room-filling omnidirectional sound wrapped in acoustically transparent charcoal knit and a glowing subtle base ring that reacts to volume levels.",
+    "svgArtwork": "speaker",
+    "accentHex": "#818cf8",
+    "modelKind": "speaker",
+    "colors": [
+      { "name": "Deep Indigo", "hex": "#312e81" },
+      { "name": "Graphite", "hex": "#2f3542" },
+      { "name": "Ice Silver", "hex": "#a1aabf" }
+    ],
+    "tags": ["speaker", "audio", "music", "bluetooth", "home", "wireless", "bass", "desk", "living room"],
+    "complementaryIds": ["lumina-arc", "aurora-x1", "thermo-mug"],
+    "specs": [
+      { "label": "Output", "value": "45W Class-D Tri-Driver" },
+      { "label": "Range", "value": "42 Hz – 22 kHz" },
+      { "label": "Wireless", "value": "Wi-Fi 6 + AirPlay + BT 5.3" },
+      { "label": "Finish", "value": "Knit Mesh & Machined Alloy" }
+    ]
+  },
+  {
+    "id": "slate-keys",
+    "name": "Slate 75 Mechanical Keyboard",
+    "brand": "Keycraft",
+    "category": "Desk & Carry",
+    "price": 189,
+    "originalPrice": 219,
+    "rating": 4.9,
+    "reviews": 329,
+    "stock": 18,
+    "tagline": "Gasket-mounted CNC aluminum 75% board with muted tactile switches.",
+    "description": "Designed for effortless flow with sound-dampened silicone layers, PBT matte legends, tri-mode wireless switching, and an anodized rotary volume dial.",
+    "svgArtwork": "keyboard",
+    "accentHex": "#22d3ee",
+    "modelKind": "keyboard",
+    "colors": [
+      { "name": "Midnight Slate", "hex": "#1e293b" },
+      { "name": "Nebula Violet", "hex": "#4c1d95" },
+      { "name": "Silver Alloy", "hex": "#94a3b8" }
+    ],
+    "tags": ["keyboard", "mechanical", "desk", "office", "coding", "gaming", "wireless", "aluminum", "minimalist"],
+    "complementaryIds": ["orbit-mouse", "lumina-arc", "halo-stand"],
+    "specs": [
+      { "label": "Layout", "value": "75% Compact (82 Keys)" },
+      { "label": "Switches", "value": "Hot-Swap Tactile Linear" },
+      { "label": "Chassis", "value": "CNC Anodized Aluminum" },
+      { "label": "Battery", "value": "4000 mAh (Up to 180 hrs)" }
+    ]
+  },
+  {
+    "id": "orbit-mouse",
+    "name": "Orbit Precision Wireless Mouse",
+    "brand": "Keycraft",
+    "category": "Desk & Carry",
+    "price": 95,
+    "rating": 4.7,
+    "reviews": 412,
+    "stock": 25,
+    "tagline": "Sculpted magnesium-shell mouse with magnetic scroll wheel.",
+    "description": "Balanced for long creative and engineering sessions with a 26K DPI optical sensor, whisper-quiet clicks, and seamless 3-device Bluetooth toggling.",
+    "svgArtwork": "mouse",
+    "accentHex": "#38bdf8",
+    "modelKind": "mouse",
+    "colors": [
+      { "name": "Charcoal", "hex": "#272c3a" },
+      { "name": "Cyan Trim", "hex": "#0891b2" },
+      { "name": "Frost Gray", "hex": "#9aa3b2" }
+    ],
+    "tags": ["mouse", "desk", "wireless", "ergonomic", "cheap", "budget", "office", "gaming", "work"],
+    "complementaryIds": ["slate-keys", "halo-stand", "lumina-arc"],
+    "specs": [
+      { "label": "Sensor", "value": "26,000 DPI Optical" },
+      { "label": "Weight", "value": "64 g Ultra-Light" },
+      { "label": "Polling", "value": "1000 Hz Wireless" },
+      { "label": "Battery", "value": "90 hrs USB-C Fast Charge" }
+    ]
+  },
+  {
+    "id": "prism-pack",
+    "name": "Prism Modular Tech Backpack",
+    "brand": "Nomad Grid",
+    "category": "Desk & Carry",
+    "price": 165,
+    "originalPrice": 195,
+    "rating": 4.8,
+    "reviews": 274,
+    "stock": 15,
+    "tagline": "Weatherproof 22L ballistic shell with suspended laptop vault.",
+    "description": "Built for daily carry and weekend flights with magnetic quick-access pockets, padded camera dividers, hidden passport sleeve, and breathable molded spine.",
+    "svgArtwork": "backpack",
+    "accentHex": "#a78bfa",
+    "modelKind": "backpack",
+    "colors": [
+      { "name": "Obsidian Matte", "hex": "#1e2230" },
+      { "name": "Storm Slate", "hex": "#475569" },
+      { "name": "Deep Violet", "hex": "#3b2e64" }
+    ],
+    "tags": ["backpack", "bag", "carry", "travel", "laptop", "weatherproof", "commute", "minimalist", "camera"],
+    "complementaryIds": ["solaris-m5", "flux-wallet", "thermo-mug"],
+    "specs": [
+      { "label": "Capacity", "value": "22 Liters" },
+      { "label": "Laptop Fit", "value": "Up to 16-inch" },
+      { "label": "Shell", "value": "840D Recycled Ballistic Nylon" },
+      { "label": "Zippers", "value": "YKK AquaGuard Sealed" }
+    ]
+  },
+  {
+    "id": "krono-glasses",
+    "name": "Krono Blue-Light Frame Glasses",
+    "brand": "ChronoLab",
+    "category": "Wearables",
+    "price": 129,
+    "rating": 4.6,
+    "reviews": 198,
+    "stock": 20,
+    "tagline": "Featherweight titanium eyewear with anti-glare crystal optics.",
+    "description": "Reduce eye fatigue during late design sprints with virtually invisible beta-titanium arms and multi-layer hydrophobic blue-spectrum filtering lenses.",
+    "svgArtwork": "glasses",
+    "accentHex": "#c084fc",
+    "modelKind": "glasses",
+    "colors": [
+      { "name": "Gunmetal", "hex": "#3f4656" },
+      { "name": "Champagne Silver", "hex": "#a8a29e" },
+      { "name": "Smoke Violet", "hex": "#5b4875" }
+    ],
+    "tags": ["glasses", "eyewear", "wearable", "desk", "screen", "titanium", "style", "fashion", "budget"],
+    "complementaryIds": ["pulse-s4", "slate-keys", "lumina-arc"],
+    "specs": [
+      { "label": "Frame", "value": "Japanese Beta-Titanium" },
+      { "label": "Lenses", "value": "CR-39 Anti-Reflective" },
+      { "label": "Blue Filter", "value": "38% High-Energy Spectrum" },
+      { "label": "Weight", "value": "14 g" }
+    ]
+  },
+  {
+    "id": "thermo-mug",
+    "name": "Verve Ceramic Smart Mug",
+    "brand": "Atelier Lux",
+    "category": "Home & Lighting",
+    "price": 78,
+    "rating": 4.7,
+    "reviews": 389,
+    "stock": 35,
+    "tagline": "Double-wall matte ceramic vessel with induction coaster warmer.",
+    "description": "Keeps espresso or pour-over at a precise 58°C for hours. Includes a minimal wireless-charging slate base that doubles as a Qi pad for earbuds.",
+    "svgArtwork": "mug",
+    "accentHex": "#fbbf24",
+    "modelKind": "mug",
+    "colors": [
+      { "name": "Obsidian Matte", "hex": "#1f2430" },
+      { "name": "Sand Stone", "hex": "#9c9489" },
+      { "name": "Indigo Clay", "hex": "#3f3b70" }
+    ],
+    "tags": ["mug", "coffee", "desk", "home", "ceramic", "cheap", "budget", "gift", "kitchen", "warmer"],
+    "complementaryIds": ["lumina-arc", "slate-keys", "echo-mini"],
+    "specs": [
+      { "label": "Capacity", "value": "320 ml (11 oz)" },
+      { "label": "Target Temp", "value": "52°C / 58°C / 65°C" },
+      { "label": "Coaster", "value": "Qi Dual-Purpose Pad" },
+      { "label": "Finish", "value": "Food-Safe Matte Ceramic" }
+    ]
+  },
+  {
+    "id": "halo-stand",
+    "name": "Halo Acoustic Headphone Stand",
+    "brand": "Atelier Lux",
+    "category": "Home & Lighting",
+    "price": 85,
+    "rating": 4.8,
+    "reviews": 156,
+    "stock": 28,
+    "tagline": "Weighted brushed-alloy headphone perch with soft halo base.",
+    "description": "Sculptural crescent cradle engineered to protect headband padding while subtly illuminating your desk surface with a soft diffused violet-cyan edge.",
+    "svgArtwork": "stand",
+    "accentHex": "#22d3ee",
+    "modelKind": "stand",
+    "colors": [
+      { "name": "Brushed Silver", "hex": "#9ca3af" },
+      { "name": "Dark Graphite", "hex": "#2a303f" }
+    ],
+    "tags": ["stand", "headphone stand", "desk", "home", "lighting", "accessory", "cheap", "budget", "aluminum"],
+    "complementaryIds": ["aurora-x1", "lumina-arc", "slate-keys"],
+    "specs": [
+      { "label": "Base", "value": "Weighted Solid Steel (680g)" },
+      { "label": "Height", "value": "265 mm" },
+      { "label": "Lighting", "value": "USB-C Dimmer Accent" },
+      { "label": "Padding", "value": "Soft Silicone Arc" }
+    ]
+  },
+  {
+    "id": "flux-wallet",
+    "name": "Flux Magnetic Card Wallet",
+    "brand": "Nomad Grid",
+    "category": "Desk & Carry",
+    "price": 59,
+    "rating": 4.7,
+    "reviews": 461,
+    "stock": 40,
+    "tagline": "RFID-shielded anodized aluminum slim wallet with instant fan tab.",
+    "description": "Holds up to 8 embossed cards and folded bills in an ultra-thin profile. Smooth precision pop-up trigger gives instant single-hand card selection.",
+    "svgArtwork": "wallet",
+    "accentHex": "#818cf8",
+    "modelKind": "wallet",
+    "colors": [
+      { "name": "Midnight Black", "hex": "#181d2b" },
+      { "name": "Cobalt Slate", "hex": "#334155" },
+      { "name": "Violet Alloy", "hex": "#5b21b6" }
+    ],
+    "tags": ["wallet", "carry", "slim", "cheap", "budget", "gift", "everyday", "rfid", "minimalist", "pocket"],
+    "complementaryIds": ["prism-pack", "velo-earbuds", "pulse-s4"],
+    "specs": [
+      { "label": "Capacity", "value": "Up to 8 Cards + Cash Clip" },
+      { "label": "Shielding", "value": "Full RFID Blocking Core" },
+      { "label": "Thickness", "value": "8.4 mm" },
+      { "label": "Material", "value": "6061 Aerospace Aluminum" }
+    ]
+  }
+]
